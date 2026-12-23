@@ -69,7 +69,7 @@ The queries use SQL concepts including:
 
 ### Business Questions and SQL Queries
 
-#### 1. Overall Business Performance
+## 1. Overall Business Performance
 
 Analyzes total sales, profit, unique orders, quantity sold and average order value.
 
